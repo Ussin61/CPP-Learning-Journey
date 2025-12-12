@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Kaynak.cpp" charset="ISO-8859-9" />
+    <file url="file://$PROJECT_DIR$/Map.cpp" charset="ISO-8859-9" />
+    <file url="file://$PROJECT_DIR$/VektorOrnk.cpp" charset="ISO-8859-9" />
+    <file url="file://$PROJECT_DIR$/exam1.cpp" charset="ISO-8859-9" />
+    <file url="file://$PROJECT_DIR$/exammy.cpp" charset="ISO-8859-9" />
+    <file url="file://$PROJECT_DIR$/midternmyturn.cpp" charset="ISO-8859-9" />
+    <file url="file://$PROJECT_DIR$/midternsoru.cpp" charset="ISO-8859-9" />
+    <file url="file://$PROJECT_DIR$/soru1.cpp" charset="ISO-8859-9" />
+    <file url="file://$PROJECT_DIR$/vektor.cpp" charset="ISO-8859-9" />
+  </component>
+</project>
